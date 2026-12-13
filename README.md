@@ -16,7 +16,7 @@
 
 ### 👨‍💻 About Me
 
-- 📱 **Mobile & Flutter Engineer** experienced in building production-oriented apps with **Flutter, BLoC/Cubit, GoRouter, Firebase, and Supabase**.
+- 📱 **Mobile & Flutter Engineer** experienced in building production-oriented apps with **Flutter, BLoC/Cubit, GoRouter, Native Android Platform Views, Firebase, and Supabase**.
 - 🎓 **B.Sc. in Information Technology** student at **6 October Technological University** (2023 – 2027) | Based in **Giza, Egypt**.
 - 👨‍🏫 **Technical Instructor & Junior Trainer** (Ministry of Youth & Sports – Digital Inclusion Unit): delivered **20+ hands-on labs** to **50+ students**, mentoring them on clean code and Git/GitHub workflows.
 - 🏆 **7th Place across Africa** — *African Tech Challenge (ATC)* in Native Android Development & Java (90+ intensive training hours).
@@ -29,6 +29,7 @@
 **Mobile & Game Dev**
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![Android](https://img.shields.io/badge/Android_Java-3DDC84?style=flat-square&logo=android&logoColor=black)
 ![Flame](https://img.shields.io/badge/Flame_Engine-FF5722?style=flat-square)
 
@@ -53,8 +54,10 @@
 | Project | Stack | Highlights |
 | :--- | :--- | :--- |
 | **[Resala](https://github.com/abdlla7/resala)** | `Flutter` `BLoC` `GoRouter` `Firebase` | Educational courses platform with Google Auth, Firestore atomic transactions for code redemption, Crashlytics, and 22 unit/widget tests. |
+| **[Hand Reader](https://github.com/abdlla7/hand-reader)** | `Flutter` `Kotlin` `CameraX` `MediaPipe` | Real-time on-device hand gesture recognition bridging native Android CameraX + MediaPipe via Flutter Platform Views (`AndroidView`). |
 | **[Arabic Puzzle](https://github.com/abdlla7/arabic-puzzle)** | `Flutter` `Cubit` `TTS` `CustomPainter` | Interactive Arabic word puzzle game for kids with 3 game modes, streak multipliers, custom canvas effects, and unit/cubit tests. |
 | **[Exam-Game](https://github.com/abdlla7/Exam-Game)** | `Flutter` `Flame` `Audioplayers` | 2D educational action game featuring physics-based collision detection, sprite animations, and reactive audio feedback. |
+| **[GF Student](https://github.com/abdlla7/gf-student-app)** | `Flutter` `Firebase Auth` `SharedPreferences` | Student learning portal with Firebase authentication, course browsing, daily quotes, and persistent Light/Dark theming. |
 | **[Gradify](https://github.com/abdlla7/Gradify)** | `Flutter` `Supabase` `PostgreSQL` | Student productivity ecosystem combining task management, study timer, GPA/calculator tools, and cloud-synced auth. |
 | **[Camp-Project](https://github.com/abdlla7/Camp-Project)** | `Python` `Streamlit` `Gemini API` `Pandas` | Data-driven ordering interface with an embedded conversational AI agent and CSV transactional logging. |
 
