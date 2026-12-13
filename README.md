@@ -52,7 +52,8 @@
 
 | Project | Stack | Highlights |
 | :--- | :--- | :--- |
-| **[Resala](https://github.com/abdlla7/resala)** | `Flutter` `BLoC` `GoRouter` `Firebase` | Educational courses platform with Google Auth, Firestore atomic transactions for code redemption, Crashlytics, and RTL Arabic support. |
+| **[Resala](https://github.com/abdlla7/resala)** | `Flutter` `BLoC` `GoRouter` `Firebase` | Educational courses platform with Google Auth, Firestore atomic transactions for code redemption, Crashlytics, and 22 unit/widget tests. |
+| **[Arabic Puzzle](https://github.com/abdlla7/arabic-puzzle)** | `Flutter` `Cubit` `TTS` `CustomPainter` | Interactive Arabic word puzzle game for kids with 3 game modes, streak multipliers, custom canvas effects, and unit/cubit tests. |
 | **[Exam-Game](https://github.com/abdlla7/Exam-Game)** | `Flutter` `Flame` `Audioplayers` | 2D educational action game featuring physics-based collision detection, sprite animations, and reactive audio feedback. |
 | **[Gradify](https://github.com/abdlla7/Gradify)** | `Flutter` `Supabase` `PostgreSQL` | Student productivity ecosystem combining task management, study timer, GPA/calculator tools, and cloud-synced auth. |
 | **[Camp-Project](https://github.com/abdlla7/Camp-Project)** | `Python` `Streamlit` `Gemini API` `Pandas` | Data-driven ordering interface with an embedded conversational AI agent and CSV transactional logging. |
